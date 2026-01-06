@@ -6,3 +6,24 @@
     font-weight: bold;
     color: rgb(62, 1, 1);
 }
+
+main{
+    height: 350px;;
+    background-color: rgba(248, 248, 177, 0.546);
+    padding: 20px;
+    background-image: url('../css/person.jpg');
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: 20%;
+
+}
+
+#main-div{
+    width: 300px;
+    height: 220px;
+    padding: 10px;
+    margin-left: 500px;
+    margin-top: 60px;
+    box-shadow: rgba(0, 0, 0, 0.548) 10px 10px 10px ;
+    border-radius: 5px;
+}
